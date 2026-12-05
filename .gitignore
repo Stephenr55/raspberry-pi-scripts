@@ -1,0 +1,4 @@
+# Bash scripts for Raspberry Pi OS maintenance
+*.log
+*.tmp
+.DS_Store
